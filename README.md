@@ -16,4 +16,4 @@ Example of a gRPC server and client using Go.
 Go
 
 ## Author
-ChatGPT5, prompted by Arturo Mora-Rioja.
+Nitin Gurbani, from the book *Mastering RESTful API Development with Go* (Orange Education Pvt Ltd, AVA, 2025), altered by Arturo Mora-Rioja with help from ChatGPT5.
