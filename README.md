@@ -7,10 +7,10 @@ Example of a gRPC server and client using Go.
     - `go build -o bin/hello-server.exe ./cmd/server`
     - `go build -o bin/hello-client.exe ./cmd/client`
 3. Open 2 terminals
-    - In one of them, run the server: `./bin/server/hello-server`
-    - In another one, run the client: `./bin/server/hello-client`
+    - In one of them, run the server: `./bin/hello-server`
+    - In another one, run the client: `./bin/hello-client`
     - The text "Hello, EK" will be received from the server and displayed in the standard output
-4. Stop a client or the server with `Ctrl+C`
+4. Stop the server with `Ctrl+C`
 
 ## Tools
 Go
