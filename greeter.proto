@@ -1,8 +1,8 @@
 syntax = "proto3";
 
-package hello;
+package greeter;
 
-option go_package = "./;hello";
+option go_package = "./;greeter";
 
 message HelloRequest {
   string name = 1;
